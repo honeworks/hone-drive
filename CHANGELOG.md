@@ -6,6 +6,8 @@ design changed is in [`design/changes/`](design/changes/).
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-02
+
 ### Added
 
 - The model shelf ([0003](design/changes/0003-model-shelf.md)): move models to a drive and bring them back,
@@ -64,3 +66,6 @@ design changed is in [`design/changes/`](design/changes/).
   likely hiding places (D-011); byte-identical duplicates; runs on disk; `hone-drive scan`, `runs`,
   `show`; recorded machines for the tests (D-012).
 - Repository created with the proposed design ([0001](design/changes/0001-initial-design.md)).
+
+[Unreleased]: https://github.com/honeworks/hone-drive/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/honeworks/hone-drive/releases/tag/v0.1.0

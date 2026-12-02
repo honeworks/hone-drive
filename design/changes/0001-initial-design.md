@@ -2,7 +2,7 @@
 
 ## Status
 
-`accepted 2026-10-18 by the owner ("accepted")`. Proposed the same day; the open questions in
+`accepted 2026-10-18 by the owner ("accepted")`, implemented in 0.0.1 and first released in 0.1.0. Proposed the same day; the open questions in
 [decisions.md](../decisions.md) were accepted with their proposed options.
 
 ## Context
