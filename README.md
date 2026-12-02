@@ -77,18 +77,18 @@ hone-drive answers them in a minute. The full story, with every measurement, is 
 
 ## Install and run
 
-hone-drive is not on PyPI yet. With [uv](https://docs.astral.sh/uv/), run it straight from GitHub:
+With [uv](https://docs.astral.sh/uv/), run it straight from PyPI:
 
 ```bash
-uvx --from git+https://github.com/honeworks/hone-drive hone-drive
+uvx hone-drive
 ```
 
 That opens the dashboard in your browser. Click **Scan this computer**, then **Test all drives**. To
 install it instead:
 
 ```bash
-uv tool install git+https://github.com/honeworks/hone-drive
-# or: pipx install git+https://github.com/honeworks/hone-drive
+uv tool install hone-drive
+# or: pipx install hone-drive
 hone-drive
 ```
 
